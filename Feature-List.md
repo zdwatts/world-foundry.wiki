@@ -15,4 +15,6 @@ Welcome to the capstone wiki!
 
 
 # Bonus Features
+## Reference Images
+- Users can link images to documents to trigger their imagination, such as character or landscape inspiration
 # Stretch Goals
