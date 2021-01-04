@@ -12,8 +12,6 @@ Welcome to the capstone wiki!
     page.
 ## Corkboard/Storyboard
 - Users can organize plot threads, characters, settings, lore, etc. in one place for visual organization. This helps writers piece together complex narratives.
-
-
 # Bonus Features
 ## Reference Images
 - Users can link images to documents to trigger their imagination, such as character or landscape inspiration
