@@ -10,6 +10,8 @@ Welcome to the capstone wiki!
 - Users can create links within documents that will refer to other documents
   * e.g. a plot thread document may reference a specific character. A link allows the user to turn that character reference into a link to that character's 
     page.
+## Corkboard/Storyboard
+- Users can organize plot threads, characters, settings, lore, etc. in one place for visual organization. This helps writers piece together complex narratives.
 
 
 # Bonus Features
