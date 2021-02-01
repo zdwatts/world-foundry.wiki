@@ -1,2 +1,2 @@
-Welcome to the capstone wiki!
+Welcome to the World Foundry wiki!
 ***
